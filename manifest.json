@@ -1,0 +1,10 @@
+{
+  "name": "Budget Tracker",
+  "short_name": "Budget",
+  "description": "Monthly budget tracker in shekels",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1D9E75",
+  "orientation": "portrait"
+}
